@@ -1,0 +1,26 @@
+{
+  "name": "kin",
+  "version": "1.1.0",
+  "description": "Kin HR in Claude: leave, attendance, people, payslips, approvals and reports from your company's Kin, as you, with every change shown to you first.",
+  "author": {
+    "name": "Kin",
+    "url": "https://kinhq.in"
+  },
+  "homepage": "https://kinhq.in/claude",
+  "keywords": [
+    "hr",
+    "hrms",
+    "leave",
+    "attendance",
+    "payroll",
+    "approvals",
+    "people",
+    "ai"
+  ],
+  "license": "MIT",
+  "repository": "https://github.com/vijay-techstalwarts/kin-claude-plugin",
+  "icon": "./logo.png",
+  "documentationUrl": "https://mcp.kinhq.in/",
+  "supportUrl": "https://mcp.kinhq.in/#support",
+  "privacyPolicyUrl": "https://mcp.kinhq.in/privacy"
+}

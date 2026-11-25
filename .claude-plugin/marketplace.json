@@ -1,0 +1,9 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "kin",
+  "description": "Kin HR for Claude: leave, attendance, people, payslips, approvals and reports from your company's Kin.",
+  "owner": { "name": "Kin", "email": "support@kinhq.in", "url": "https://kinhq.in" },
+  "plugins": [
+    { "name": "kin", "source": "./", "description": "Kin HR in Claude: leave, attendance, people, payslips, approvals and reports, as you, with every change shown to you first.", "category": "productivity", "tags": ["hr", "hrms", "leave", "attendance", "payroll", "approvals"] }
+  ]
+}
